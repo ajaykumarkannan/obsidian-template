@@ -1,0 +1,39 @@
+{
+  "addNewlinesAroundHeadings": true,
+  "additionalMetadataBeforeArchiving": {
+    "addMetadata": true,
+    "dateFormat": "YYYY-MM-DD",
+    "metadata": "🔒 [[{{date}}]] 🕸️ {{headingChain}}"
+  },
+  "additionalTaskPattern": "",
+  "archiveAllCheckedTaskTypes": false,
+  "archiveHeadingDepth": 1,
+  "archiveToSeparateFile": false,
+  "separateFileType": "Custom note",
+  "obsidianTasksCompletedDateFormat": "YYYY-MM-DD",
+  "archiveUnderHeading": true,
+  "dateFormat": "YYYY-MM-DD",
+  "defaultArchiveFileName": "{{sourceFileName}} (archive)",
+  "headings": [
+    {
+      "text": "Archived"
+    }
+  ],
+  "listItems": [],
+  "indentationSettings": {
+    "useTab": true,
+    "tabSize": 2
+  },
+  "rules": [],
+  "sortAlphabetically": false,
+  "taskSortOrder": "Newest first",
+  "textReplacement": {
+    "applyReplacement": false,
+    "regex": "#([A-Za-z-]+)",
+    "replacement": "@$1",
+    "replacementTest": "task #some-tag"
+  },
+  "useAdditionalTaskPattern": false,
+  "archiveUnderListItems": false,
+  "archiveOnlyIfSubtasksAreDone": true
+}

@@ -1,0 +1,32 @@
+/* @settings
+
+name: Hide Properties View
+id: hide-properties-view
+settings:
+  -
+    id: metadata-display-reading
+    title: Hide properties in Reading view
+    type: variable-select
+    default: block
+    options:
+      -
+        label: Show
+        value: block
+      -
+        label: Hide
+        value: none
+  -
+    id: metadata-display-editing
+    title: Hide properties in Live Preview
+    type: variable-select
+    default: block
+    options:
+      -
+        label: Show
+        value: block
+      -
+        label: Hide
+        value: none
+
+*/
+

@@ -1,0 +1,11 @@
+{
+  "theme": "system",
+  "translucency": false,
+  "showRibbon": false,
+  "baseFontSize": 18,
+  "baseFontSizeAction": true,
+  "cssTheme": "",
+  "enabledCssSnippets": [
+    "props"
+  ]
+}

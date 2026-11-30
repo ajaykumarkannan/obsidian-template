@@ -1,0 +1,3 @@
+[submodule ".obsidian/plugins/obsidian-update-tasks"]
+	path = .obsidian/plugins/obsidian-update-tasks
+	url = https://github.com/ajaykumarkannan/obsidian-update-tasks.git
